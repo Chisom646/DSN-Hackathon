@@ -18,3 +18,5 @@ The project demonstrates how to systematically optimize a machine learning model
 📜 Outcome
 
 After tuning, the optimized LightGBM model achieves lower RMSE compared to the baseline, showing the impact of proper hyperparameter optimization on model performance.
+
+The train dataset can be gotten from : https://www.kaggle.com/competitions/hackathon-qualification/data
